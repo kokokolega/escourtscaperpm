@@ -1,0 +1,23 @@
+{
+  "date": "2025-10-16",
+  "cases": [
+    {
+      "serial_no": 1,
+      "case_number": "CR1234/2022",
+      "court_name": "Hon. ABC Court",
+      "status": "Listed"
+    },
+    {
+      "serial_no": 2,
+      "case_number": "CV5678/2023",
+      "court_name": "Hon. XYZ Court",
+      "status": "Listed"
+    },
+    {
+      "serial_no": 3,
+      "case_number": "CR9876/2021",
+      "court_name": "Hon. PQR Court",
+      "status": "Not Listed"
+    }
+  ]
+}
